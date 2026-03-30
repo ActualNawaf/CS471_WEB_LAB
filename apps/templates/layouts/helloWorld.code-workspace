@@ -1,0 +1,120 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../OneDrive/المستندات/helloWorld"
+		},
+		{
+			"path": "../../../../../OneDrive/Desktop/CS214 - Data structures"
+		},
+		{
+			"path": "../../../../../OneDrive/Desktop/MATH 317 - codes"
+		},
+		{
+			"path": "../../../../../OneDrive/Desktop/CS 224 Compiler des"
+		},
+		{
+			"path": "../../../../../OneDrive/المستندات/CMP1"
+		},
+		{
+			"path": "../../../../../OneDrive/المستندات/CMP2"
+		},
+		{
+			"path": "../../../../../OneDrive/المستندات/CompilerProject"
+		},
+		{
+			"path": "../../../../../Documents/CS214_PROJECT"
+		},
+		{
+			"path": "../../../../../Documents/CS342-proj"
+		},
+		{
+			"path": "../../../../../Documents/code"
+		},
+		{
+			"path": "../../../../../Documents/pythonCodes"
+		},
+		{
+			"path": "../../../../../Documents/Machine Learning"
+		},
+		{
+			"path": "../../../../../Documents/CS 492"
+		},
+		{
+			"path": "../../../../../Documents/CS341"
+		},
+		{
+			"path": "../../../../../Documents/SignToEnglish"
+		},
+		{
+			"path": "../../../../../Documents/ArabicCorrection"
+		},
+		{
+			"path": "../../../../../Documents/personalFUNProjs"
+		},
+		{
+			"path": "../../../../../Documents/OpenGLSetup/OpenGLSetup/OpenGLSetup"
+		},
+		{
+			"path": "../../../.."
+		},
+		{
+			"path": "../../../../../CS471_lab"
+		},
+		{
+			"path": "../../../../../Documents/GP_Face_D_R"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"array": "cpp",
+			"atomic": "cpp",
+			"bit": "cpp",
+			"*.tcc": "cpp",
+			"cctype": "cpp",
+			"clocale": "cpp",
+			"cmath": "cpp",
+			"compare": "cpp",
+			"concepts": "cpp",
+			"cstddef": "cpp",
+			"cstdint": "cpp",
+			"cstdio": "cpp",
+			"cstdlib": "cpp",
+			"cwchar": "cpp",
+			"cwctype": "cpp",
+			"deque": "cpp",
+			"string": "cpp",
+			"unordered_map": "cpp",
+			"vector": "cpp",
+			"exception": "cpp",
+			"algorithm": "cpp",
+			"functional": "cpp",
+			"iterator": "cpp",
+			"memory": "cpp",
+			"memory_resource": "cpp",
+			"numeric": "cpp",
+			"optional": "cpp",
+			"random": "cpp",
+			"string_view": "cpp",
+			"system_error": "cpp",
+			"tuple": "cpp",
+			"type_traits": "cpp",
+			"utility": "cpp",
+			"initializer_list": "cpp",
+			"iosfwd": "cpp",
+			"iostream": "cpp",
+			"istream": "cpp",
+			"limits": "cpp",
+			"new": "cpp",
+			"numbers": "cpp",
+			"ostream": "cpp",
+			"stdexcept": "cpp",
+			"streambuf": "cpp",
+			"typeinfo": "cpp",
+			"global.h": "c",
+			"stdio.h": "c"
+		},
+		"workbench.editor.splitInGroupLayout": "horizontal",
+		"workbench.editor.wrapTabs": true,
+		"workbench.editor.pinnedTabsOnSeparateRow": true
+	}
+}

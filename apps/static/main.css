@@ -1,0 +1,94 @@
+body {
+  background-color: white;
+}
+h1 {
+   text-align: center; 
+   font-size: medium;
+  a{color: red;}
+  background-color: rgb(173, 255, 178);
+  padding: 20px;
+  margin: auto;
+}
+
+h2 {
+    text-align: center; 
+    font-size: x-large ;
+    a {color: rgb(255, 225, 0);}
+    background-color: rgb(92, 92, 92);
+    padding: 10px;
+    margin: auto;
+    
+      
+}
+
+h3 {
+    text-align: center; 
+    font-size: x-large;
+    a{ color: white; } 
+    background-color: black;
+    padding: 20px;
+    margin: auto;
+      
+}
+
+
+h4{
+  text-align: left;
+    font-size: xx-large;
+  background-color: rgb(251, 255, 192);
+    color: rgb(10, 74, 10);
+    padding: 20px;
+}
+
+.bold{
+    font-weight: bold;
+}
+
+.strong{
+    font-weight: bold;
+}
+.italic{
+    font-style: italic;
+}
+.emphasize{
+    font-style: italic;
+}
+.small{
+    font-size: smaller;
+}
+.mark{
+    background-color: yellow;
+}
+.del{
+    text-decoration: line-through;
+}
+.ins{
+    text-decoration: underline;
+}
+.sub{
+    vertical-align: sub;
+    font-size: smaller;
+}
+.sup{
+    vertical-align: super;
+    font-size: smaller;
+}
+
+h5{
+  background-color: teal;
+  color: white;
+  font-size: xx-large;
+  text-align: left;
+}
+
+.table1, th, td {
+  text-align: center;
+  border: 1px solid black;
+  margin: auto;
+}
+.table2 {
+  text-align: center;
+  border: 1px solid black;
+  border-collapse: collapse;
+  margin: auto;
+}
